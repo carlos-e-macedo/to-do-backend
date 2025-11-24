@@ -4,6 +4,13 @@ const app = express();
 const port = 3000;
 const bcrypt = require("bcrypt");
 const { getPool } = require('./connection');
+const cors = require("cors");
+
+app.use(cors({
+  origin: "*",
+  methods: "GET,POST,PUT,DELETE,OPTIONS",
+  allowedHeaders: "Content-Type, Authorization"
+}));
 
 
 
